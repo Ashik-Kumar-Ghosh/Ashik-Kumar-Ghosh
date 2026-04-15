@@ -1,7 +1,7 @@
 ## Hi there 👋  
 
 ![Profile views](https://komarev.com/ghpvc/?username=AshikGithub&color=blue)
-<img align='right' src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="600">
+<img align='right' src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="500">
 ## 🚀 About Me
 
 I am ✨ **Ashik Kumar Ghosh** ✨ — a passionate **Data Analyst** with a strong interest in **Supply Chain Analytics** and **Business Intelligence**.  
